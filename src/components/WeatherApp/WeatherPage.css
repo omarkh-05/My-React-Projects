@@ -1,0 +1,40 @@
+.weatherapp-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: none;
+  border-radius: 10px;
+  box-shadow: 9px 9px 20px rgb(0, 0, 0, 0.5);
+  color: #fff;
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card-title {
+  width: 100%;
+  display: flex;
+  align-items: end;
+  justify-content: start;
+  gap: 25px;
+}
+
+.mainData-panel {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.detailsInfo-panel {
+  width: 100%;
+  line-height: 2rem;
+}
+.degree-panel {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  font-size: larger;
+}

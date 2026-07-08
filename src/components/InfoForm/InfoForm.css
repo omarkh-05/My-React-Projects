@@ -1,0 +1,87 @@
+
+.loancard {
+  width: 100%;
+  background-color: rgb(17, 59, 114);
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 17px black;
+}
+.loancard form {
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+.loancard form button {
+  padding: 15px;
+  background-color: rgb(136, 82, 180);
+  color: rgb(233, 233, 233);
+  border: none;
+  border-radius: 7px;
+  box-shadow: 10px 10px 17px rgb(0, 0, 0, 0.4);
+  cursor: pointer;
+  align-self: center;
+}
+.loancard form input,
+.loancard form select {
+  padding: 7px;
+  background-color: rgb(245, 245, 245, 0.9);
+  color: #000;
+  border: none;
+}
+.loancard form input[type="checkbox"] {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  align-self: center;
+}
+.loancard h1 {
+  padding: 20px;
+  text-align: center;
+}
+
+.disabled-btn {
+  background-color: rgb(116, 116, 116) !important;
+  cursor: not-allowed !important;
+  opacity: 0.8;
+}
+
+/* POPUP MENU */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.popup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 40%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+
+  background-color: rgb(255, 255, 255, 0.9);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
+  z-index: 1000;
+  text-align: center;
+}
+h1 {
+  line-height: 1.1;
+}
+.error-message {
+  color: red;
+}
+.ok-message {
+  color: green;
+}

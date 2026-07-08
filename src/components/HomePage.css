@@ -1,0 +1,74 @@
+/* الحاوية الرئيسية */
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* صندوق المحتوى */
+.home-content {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* العنوان */
+.home-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+/* الوصف */
+.home-content p {
+  font-size: 1.2rem;
+  color: #cbd5e1;
+  margin-bottom: 35px;
+}
+
+/* مجموعة الأزرار */
+.buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* تصميم الأزرار */
+.buttons button {
+  padding: 16px 38px;
+  font-size: 18px;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* الزر الأساسي */
+.primary-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.primary-btn:hover {
+  background: #2563eb;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+}
+
+/* الزر الثانوي */
+.secondary-btn {
+  background: rgb(42, 50, 143);
+  color: white;
+  border: 2px solid #64748b;
+}
+
+.secondary-btn:hover {
+  background: #334155;
+  border-color: #94a3b8;
+  transform: translateY(-3px);
+}

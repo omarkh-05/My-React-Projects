@@ -1,0 +1,36 @@
+.task-container {
+  width: 100%;
+  border-radius: 5px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+  background-color: rgb(35, 35, 114);
+  padding: 10px;
+  transition: padding 0.3s ease;
+}
+.task-container:hover {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.task-info {
+  color: rgb(238, 236, 236);
+  display: flex;
+  justify-content: start;
+  align-items: end;
+  flex-direction: column;
+  flex-wrap: wrap;
+  overflow: auto;
+  line-height: 30px;
+}
+.task-completed {
+  background-color: #1d9e12 !important;
+  color: white !important;
+}
+.task-completed:hover {
+  background-color: #188b0d !important;
+}
+.task-notcompleted {
+  background-color: #3b3b3b !important;
+  color: white !important;
+}
+.task-notcompleted:hover {
+  background-color: #353535 !important;
+}
